@@ -5,5 +5,5 @@ MAV-clic is a new, large scaled, user-friendly, interactive, cross-platform, enc
 ![MAV-Clic: Management, Analysis and Visualization of Clinical Data](https://github.com/drzeeshanahmed/mav-clic/blob/master/MAVclic.png)
 
 **MAV-clic Team**:
-Asst. Prof. Dr. Zeeshan Ahmed
-Asst. Prof. Dr. Min Jung Kim
+* Asst. Prof. Dr. Zeeshan Ahmed
+* Asst. Prof. Dr. Min Jung Kim
