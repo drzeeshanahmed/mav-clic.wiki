@@ -1,1 +1,1 @@
-Management, Analysis and Visualization of Clinical Big Data
+MAV-clic (Management, Analysis and Visualization of Clinical Big Data)
