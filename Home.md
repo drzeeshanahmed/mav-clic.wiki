@@ -1,4 +1,6 @@
-Welcome to the mav-clic wiki!
+Welcome to the MAV-clic wiki!
+
+Achieving goals for the provision of better care and better health of population at lower costs together with better work-life for clinicians and staff at UConn Health, in this manuscript we present MAV-clic (Management, Analysis and Visualization of Clinical Big Data). 
 
 MAV-clic is a new, large scaled, user-friendly, interactive, cross-platform, encrypted, multi-roles based, automated, customized and centralized multi-database management system at UConn Health. MAV-clic is based on Butterfly model and product line architecture; therefore all major modules are capable of performing individual key roles as well as integrating each other.
 
