@@ -8,4 +8,4 @@ MAV-clic is a new, large scaled, user-friendly, interactive, cross-platform, enc
 * Asst. Prof. Dr. Zeeshan Ahmed
 * Asst. Prof. Dr. Min Jung Kim
 
-WEBSITE UNDER CONSTRUCTION ... STAY TUNED ... SOON MORE TO COME
+**WEBSITE UNDER CONSTRUCTION ... STAY TUNED ... SOON MORE TO COME**
